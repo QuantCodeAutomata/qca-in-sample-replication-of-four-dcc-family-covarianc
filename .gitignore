@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.csv
+*.parquet
+*.h5
+data/raw/
+!data/__init__.py
+!data/fetch.py
+!data/preprocess.py

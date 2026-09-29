@@ -1,0 +1,22 @@
+{
+  "mean_frobenius_loss": {
+    "DCC-GARCH": 10.868115934360361,
+    "DCC-CARR": 16.78051834956932,
+    "DCC-RGARCH": 11.884601151463947,
+    "DCC-OHLC": 11.901682539575045
+  },
+  "spa_pvalues": {
+    "DCC-GARCH": 1.0,
+    "DCC-CARR": 0.974,
+    "DCC-RGARCH": 0.828,
+    "DCC-OHLC": 0.784
+  },
+  "mcs_survivors": [
+    "DCC-GARCH",
+    "DCC-RGARCH",
+    "DCC-OHLC"
+  ],
+  "n_oos": 753,
+  "forecast_start": "2016-01-04",
+  "forecast_end": "2018-12-31"
+}

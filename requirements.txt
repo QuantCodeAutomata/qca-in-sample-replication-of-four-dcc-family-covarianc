@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+arch
+numba
+statsmodels
+scikit-learn
+massive
+quantstats
+pytest
+tqdm

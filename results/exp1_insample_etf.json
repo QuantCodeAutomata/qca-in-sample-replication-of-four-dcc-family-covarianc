@@ -1,0 +1,52 @@
+{
+  "mean_frobenius_loss": {
+    "DCC-GARCH": 10.660512494681669,
+    "DCC-CARR": 13.178700570963692,
+    "DCC-RGARCH": 10.135684724676464,
+    "DCC-OHLC": 10.060421329837986
+  },
+  "rivers_vuong_vs_dcc_garch": {
+    "DCC-CARR": {
+      "stat": 0.0,
+      "pval": 1.0
+    },
+    "DCC-RGARCH": {
+      "stat": 0.0,
+      "pval": 1.0
+    },
+    "DCC-OHLC": {
+      "stat": 0.0,
+      "pval": 1.0
+    }
+  },
+  "spa_pvalues": {
+    "DCC-GARCH": 1.0,
+    "DCC-CARR": 0.99,
+    "DCC-RGARCH": 0.104,
+    "DCC-OHLC": 0.116
+  },
+  "mcs_survivors": [
+    "DCC-GARCH",
+    "DCC-RGARCH",
+    "DCC-OHLC"
+  ],
+  "total_loglik": {
+    "DCC-GARCH": 1568.1969,
+    "DCC-CARR": -6137.1771,
+    "DCC-RGARCH": 1646.4067,
+    "DCC-OHLC": 1624.4862
+  },
+  "aic": {
+    "DCC-GARCH": -3092.3937,
+    "DCC-CARR": 12318.3542,
+    "DCC-RGARCH": -3248.8134,
+    "DCC-OHLC": -3204.9723
+  },
+  "bic": {
+    "DCC-GARCH": -2971.9987,
+    "DCC-CARR": 12438.7492,
+    "DCC-RGARCH": -3128.4184,
+    "DCC-OHLC": -3084.5773
+  },
+  "n_obs": 1759
+}
